@@ -3,19 +3,19 @@
 # n="string"
 # print(n)
 
-#2.
+#2.how many char in a string
 # n="string"
 # count=0
 # for i in n:
 #     count+=1
 # print(count)
 
-#3.
+#3.print every string
 # n="string"
 # for i in n:
 #     print(i,end=' ')
 
-#4.
+#4.check ovels
 # n="string function"
 # count=0
 # for i in n:
@@ -23,7 +23,7 @@
 #         count+=1
 # print(count)
 
-#5.
+#5.check consonants
 # n="string function"
 # count=0
 # for i in n:
@@ -31,7 +31,7 @@
 #         count+=1
 # print(count)
 
-#6.
+#6.how many capital letters in string
 # n='Python Is High Level language'
 # count=0
 # for i in n:
@@ -39,7 +39,7 @@
 #         count+=1
 # print(count)
 
-#7.
+#7.check how many small letters
 # n='Python Is High Level language'
 # count=0
 # for i in n:
@@ -47,7 +47,7 @@
 #         count+=1
 # print(count)
 
-#8.
+#8. check how many nums in a string
 # n="python is high level 123"
 # count=0
 # for i in n:
@@ -55,15 +55,15 @@
 #         count+=1
 # print(count)
 
-#9.
-# n="count , # @ & "
-# count=0
+#9.count special symbals
+ #n="count , # @ & "
+#count=0
 # for i in n:
 #     if not n.isalnum():
 #         count+=1
 # print(count)
 
-#10.
+#10. convert a string lower to upper
 # n="python is high"
 # for i in n:
 #     if ord(i)>=97 and ord(i)<=122:
@@ -72,7 +72,7 @@
 #     else:
 #         print(i,end=' ')
 
-#11.
+#11. coonver a string upper to lower
 # n="Python Is High"
 # for i in n:
 #     if ord(i)>=65 and ord(i)<=90:
@@ -81,14 +81,14 @@
 #     else:
 #         print(i,end=' ')
 
-#12.
+#12. reverse a string
 # n="tirumal"
 # rev=''
 # for i in n:
 #     rev=i+rev
 # print(rev)
 
-#13.
+#13.check a string weather palindrom or not
 # n="madam"
 # rev=''
 # for i in n:
@@ -98,10 +98,10 @@
 # else:
 #     print("not polimdrom string")
 
-#14.
+#14. print first letter of a string
 # n="tirumal"
 # print(n[0])
     
-#15.
+#15.print last letter of a string
 # n="tirumal"
 # print(n[-1])
