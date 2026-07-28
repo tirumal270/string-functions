@@ -1,0 +1,107 @@
+##1.print string function
+
+# n="string"
+# print(n)
+
+#2.
+# n="string"
+# count=0
+# for i in n:
+#     count+=1
+# print(count)
+
+#3.
+# n="string"
+# for i in n:
+#     print(i,end=' ')
+
+#4.
+# n="string function"
+# count=0
+# for i in n:
+#     if i in "aeiouAEIOU":
+#         count+=1
+# print(count)
+
+#5.
+# n="string function"
+# count=0
+# for i in n:
+#     if i not in "aeiouAEIOU":
+#         count+=1
+# print(count)
+
+#6.
+# n='Python Is High Level language'
+# count=0
+# for i in n:
+#     if i>='A' and i<='Z':
+#         count+=1
+# print(count)
+
+#7.
+# n='Python Is High Level language'
+# count=0
+# for i in n:
+#     if i>='a' and i<='z':
+#         count+=1
+# print(count)
+
+#8.
+# n="python is high level 123"
+# count=0
+# for i in n:
+#     if i>='1' and i<='9':
+#         count+=1
+# print(count)
+
+#9.
+# n="count , # @ & "
+# count=0
+# for i in n:
+#     if not n.isalnum():
+#         count+=1
+# print(count)
+
+#10.
+# n="python is high"
+# for i in n:
+#     if ord(i)>=97 and ord(i)<=122:
+#         n=ord(i)-32
+#         print(chr(n),end=' ')
+#     else:
+#         print(i,end=' ')
+
+#11.
+# n="Python Is High"
+# for i in n:
+#     if ord(i)>=65 and ord(i)<=90:
+#         n=ord(i)+32
+#         print(chr(n),end=' ')
+#     else:
+#         print(i,end=' ')
+
+#12.
+# n="tirumal"
+# rev=''
+# for i in n:
+#     rev=i+rev
+# print(rev)
+
+#13.
+# n="madam"
+# rev=''
+# for i in n:
+#     rev=i+rev
+# if rev==n:
+#     print("palimdrom string")
+# else:
+#     print("not polimdrom string")
+
+#14.
+# n="tirumal"
+# print(n[0])
+    
+#15.
+# n="tirumal"
+# print(n[-1])
